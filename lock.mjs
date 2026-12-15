@@ -28,7 +28,7 @@ input{border:1px solid #cfd5df;margin-bottom:12px}button{border:0;background:#27
 <form id="f"><h1>Five-year plan</h1><p>This page is confidential. Enter the password you were given.</p>
 <label for="p">Password</label><input id="p" type="password" autocomplete="current-password" autofocus required>
 <button>Open</button><div id="e" role="alert"></div></form>
-<div class="b"><img src="${img}badge-soc2-type2.png?v=3" width="52" alt="SOC 2 Type II"><img src="${img}badge-gdpr.png?v=3" width="52" alt="GDPR"></div>
+<div class="b"><img src="${img}badge-soc2-type1.png?v=3" width="52" alt="SOC 2 Type I"><img src="${img}badge-soc2-type2.png?v=3" width="52" alt="SOC 2 Type II"><img src="${img}badge-gdpr.png?v=3" width="52" alt="GDPR"></div>
 <script>
 const D={s:"${b(salt)}",i:"${b(iv)}",c:"${b(ct)}"},u=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0))
 f.onsubmit=async ev=>{ev.preventDefault();e.textContent="Opening";try{
